@@ -3171,7 +3171,7 @@ input, select, textarea {
 
 		ul.feature-icons li {
 			margin: 2.5rem 0 0 0;
-			padding: 0.5rem 0 0 4.5rem;
+			padding: 0.5rem 1.25rem 0 4.5rem;
 			position: relative;
 			width: 50%;
 		}
@@ -3878,5 +3878,21 @@ input, select, textarea {
 		body.is-ie #wrapper section > footer {
 			padding: 4rem;
 		}
+
+	}
+
+/* Role, project, and education details stay in the content column.
+   The template shifts a direct child section of .content toward the
+   left panel; these entries are body copy and should remain beside it. */
+	@media screen and (min-width: 1153px) {
+
+		#wrapper > section > .content > section {
+			left: auto;
+			position: static;
+		}
+
+			#wrapper > section > .content > section > header {
+				width: auto;
+			}
 
 	}
